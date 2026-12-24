@@ -27,7 +27,7 @@ dependencies = [
     "httpx>=0.29.0",
     "pydantic>=2.13.5",
     "feedparser>=6.0.14",
-    "tenacity>=8.0",
+    "tenacity>=9.2.1",
     "beautifulsoup4>=4.15.0",
     "yt-dlp>=2026.12.12",
 ]
